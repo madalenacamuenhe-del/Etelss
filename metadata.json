@@ -1,0 +1,8 @@
+{
+  "name": "ESTUDA+",
+  "description": "Plataforma educativa inteligente para preparação de provas e exames com análise de matrizes, aulas personalizadas, simulador de provas e tutor IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
